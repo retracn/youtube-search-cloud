@@ -15,7 +15,7 @@ import requests
 
 __all__ = ["VideosSearch", "CustomSearch", "Search", "Video", "Playlist", "VideoSortOrder", "VideoUploadDateFilter",
            "VideoDurationFilter", "SearchMode", "ResultMode", "ENDPOINT"]
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 ENDPOINT = "https://automationnation--youtube-search-scraper.apify.actor"
 MIN_TIMEOUT = 60  # live YouTube requests usually take 2-6 s

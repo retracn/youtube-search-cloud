@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "youtube-search-cloud"
-version = "0.1.0"
+version = "0.1.1"
 description = "Drop-in replacement for youtube-search-python (youtubesearchpython), which fails with httpx 0.28: VideosSearch, CustomSearch, Video and Playlist that work again."
 readme = "README.md"
 requires-python = ">=3.8"
