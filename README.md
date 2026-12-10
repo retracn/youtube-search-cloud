@@ -12,7 +12,7 @@ TypeError: AsyncClient.__init__() got an unexpected keyword argument 'proxies'
 Pinning `httpx<0.28` brings back the old library, along with its 2021 YouTube client that breaks whenever YouTube changes its pages. `youtube-search-cloud` keeps the same classes and the same result dictionaries, and gets the data from a hosted YouTube search endpoint that is kept up to date. Your code only changes its import.
 
 ```python
-# pip install git+https://github.com/retracn/youtube-search-cloud
+# pip install youtube-search-cloud      (or: pip install git+https://github.com/retracn/youtube-search-cloud)
 # export APIFY_TOKEN=your_apify_token
 from youtubesearch_cloud import VideosSearch, CustomSearch, VideoSortOrder, VideoUploadDateFilter, Video, Playlist
 # was: from youtubesearchpython import ...
