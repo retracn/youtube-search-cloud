@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "youtube-search-cloud"
+version = "0.1.0"
+description = "Drop-in replacement for youtube-search-python (youtubesearchpython), which fails with httpx 0.28: VideosSearch, CustomSearch, Video and Playlist that work again."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "AutomationNation" }]
+keywords = ["youtube-search-python", "youtubesearchpython", "youtube search", "youtube api", "VideosSearch", "httpx proxies", "youtube data api quota"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+]
+dependencies = ["requests>=2.20"]
+
+[project.urls]
+Homepage = "https://github.com/retracn/youtube-search-cloud"
+Guide = "https://retracn.github.io/automationnation-actors/guides/youtube-data-api-quota-exceeded/"
+Issues = "https://github.com/retracn/youtube-search-cloud/issues"
+
+[tool.setuptools]
+packages = ["youtubesearch_cloud"]
